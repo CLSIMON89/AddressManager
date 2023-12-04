@@ -1,0 +1,6 @@
+Change Sorting
+Display File Output
+Save to File
+Return to Edit
+Save and Exit
+Exit

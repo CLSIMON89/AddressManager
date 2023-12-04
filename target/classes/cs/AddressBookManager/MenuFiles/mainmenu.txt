@@ -1,0 +1,4 @@
+Create New File
+Open from File
+Echo File
+Exit

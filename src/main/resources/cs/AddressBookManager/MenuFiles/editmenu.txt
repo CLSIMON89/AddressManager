@@ -1,0 +1,6 @@
+Add Line
+Edit Line
+Remove Line
+Undo Changes
+Save and Exit
+Exit

@@ -1,0 +1,5 @@
+Abbreviated name	Destination type	Search key	Fax: Fax number	SIP Fax: Fax number	IP Address Fax: IP address	IP Address Fax: Port Number	Internet Fax: Internet Fax address	E-Mail: E-Mail Address	SMB: Host Address	SMB: File Path	SMB: User ID	SMB: Password	FTP: Host Address	FTP: File Path	FTP: Port Number	FTP: User ID	FTP: Password	WebDAV: Host Address	WebDAV: File Path	WebDAV: Port Number	WebDAV: User ID	WebDAV: Password	User box：User box Name
+Chandra Simon	phone	ABC	1234567890					csimon1@volstate.edu														
+Sammich Simon	phone	ABC	0987654321					imacat@google.com														
+Raynor Simon	phone	ABC	1234560978					rsimon@goblins.com														
+Linc Simon	phone	ABC	0987635241					lsimon@goblins.com														
